@@ -1,0 +1,7 @@
+nba_pressure_index:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "../data/nba_pressure_index.duckdb"
+      threads: 4
